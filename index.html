@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynex | Teknolojinin Geleceği</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to bottom, #001f3f, #003366);
+      color: #e0f7ff;
+      text-align: center;
+    }
+    header {
+      background-color: rgba(0, 51, 102, 0.7);
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    header img { height: 60px; }
+    h1 { color: #00c0ff; font-size: 42px; margin: 0; letter-spacing: 2px; }
+    h2 { color: #80dfff; margin-top: 5px; }
+    p { color: #ccefff; font-size: 18px; width: 80%; margin: 20px auto; }
+    button {
+      margin-top: 15px;
+      background: linear-gradient(90deg, #007acc, #00c0ff);
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #00c0ff, #007acc);
+    }
+    section {
+      padding: 50px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    h3 {
+      color: #00bfff;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 14px;
+      color: #99d6ff;
+      background-color: rgba(0, 51, 102, 0.7);
+    }
+    input, textarea {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: none;
+      font-size: 16px;
+    }
+    textarea { height: 100px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://r.resimlink.com/ShBlPy.jpg" alt="Dynex Logo">
+    <div>
+      <h1>⚡ DYNEX</h1>
+      <h2>Dynex'in Geleceği Burada Başlıyor</h2>
+    </div>
+  </header>
+
+  <main>
+    <section id="hakkimizda">
+      <h3>Hakkımızda</h3>
+      <p>Dynex, yenilikçi çözümlerle teknolojiyi bir adım öteye taşıyan bir topluluktur.  
+      Kodlama ve oyun ile ilgilenen herkes için burada yer var.</p>
+    </section>
+
+    <section id="projeler">
+      <h3>Projelerimiz</h3>
+      <p>Dynex olarak birçok yazılım, oyun ve tasarım projelerini hayata geçiriyoruz.  
+      Her proje teknoloji ve yaratıcılığı bir araya getiriyor.</p>
+      <button onclick="alert('Projeler sayfası yakında aktif!')">Projelerimize Göz At</button>
+    </section>
+
+    <section id="iletisim">
+      <h3>İletişim</h3>
+      <p>Bize ulaşmak için aşağıdaki formu doldurabilirsiniz:</p>
+      <form onsubmit="alert('Mesajınız gönderildi!'); return false;">
+        <input type="text" placeholder="Adınız" required><br>
+        <input type="email" placeholder="E-posta" required><br>
+        <textarea placeholder="Mesajınız" required></textarea><br>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Dynex. Tüm hakları saklıdır.
+  </footer>
+</body>
+</html>
